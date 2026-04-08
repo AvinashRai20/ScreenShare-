@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features - ScreenShare</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='features.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <i class="fas fa-share-alt"></i> ScreenShare
+        </div>
+        <nav>
+            <a href="/"><i class="fas fa-home"></i> Home</a>
+            <a href="/about"><i class="fas fa-info-circle"></i> About</a>
+            <a href="/features"><i class="fas fa-star"></i> Features</a>
+            <a href="/contact"><i class="fas fa-envelope"></i> Contact</a>
+            <a href="/signin"><i class="fas fa-user-plus"></i> Sign In</a>
+            <a href="/login"><i class="fas fa-sign-in-alt"></i> Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Powerful Features for Seamless Collaboration</h1>
+            <p>Discover what makes ScreenShare the ultimate screen sharing platform</p>
+        </section>
+
+        <section class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Room Management</h3>
+                <p>Create and join rooms instantly with unique IDs. Perfect for teachers and students.</p>
+                <img src="{{ url_for('static', filename='images/placeholder.svg') }}" alt="Room Management">
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-desktop"></i>
+                </div>
+                <h3>Screen Sharing</h3>
+                <p>Share your screen in real-time with WebRTC technology for crystal-clear quality.</p>
+                <img src="{{ url_for('static', filename='images/placeholder.svg') }}" alt="Screen Sharing">
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Secure & Private</h3>
+                <p>End-to-end encryption ensures your sessions remain private and secure.</p>
+                <img src="{{ url_for('static', filename='images/placeholder.svg') }}" alt="Secure Sharing">
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3>Cross-Platform</h3>
+                <p>Works on any device with a modern web browser - no downloads required.</p>
+                <img src="{{ url_for('static', filename='images/placeholder.svg') }}" alt="Cross Platform">
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-video"></i>
+                </div>
+                <h3>Multi-Participant</h3>
+                <p>Support for multiple participants in a single room for group collaborations.</p>
+                <img src="{{ url_for('static', filename='images/placeholder.svg') }}" alt="Multi Participant">
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <h3>Lightning Fast</h3>
+                <p>Optimized performance with minimal latency for smooth sharing experiences.</p>
+                <img src="{{ url_for('static', filename='images/placeholder.svg') }}" alt="Fast Performance">
+            </div>
+        </section>
+
+        <section class="cta">
+            <h2>Ready to Experience These Features?</h2>
+            <p>Join thousands of users who trust ScreenShare for their collaboration needs.</p>
+            <a href="/" class="btn-cta">Get Started Now</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-share-alt"></i> ScreenShare
+            </div>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <p>&copy; 2026 ScreenShare. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

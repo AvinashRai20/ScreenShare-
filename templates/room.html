@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room {{ room_id }} - ScreenShare</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1><i class="fas fa-users"></i> Room: {{ room_id }}</h1>
+        <p>Welcome to your screen sharing session. Share your screen or view others' screens.</p>
+        <div id="controls">
+            <button id="share-screen" class="btn-primary"><i class="fas fa-share"></i> Share Screen</button>
+            <button id="stop-share" class="btn-secondary"><i class="fas fa-stop"></i> Stop Sharing</button>
+        </div>
+        <div id="videos">
+            <div id="local-video-container">
+                <h3>Your Screen</h3>
+                <video id="local-video" autoplay muted></video>
+            </div>
+            <div id="remote-videos">
+                <h3>Participants' Screens</h3>
+                <!-- Remote videos will be added here -->
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.socket.io/4.0.0/socket.io.min.js"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <script>
+        const roomId = '{{ room_id }}';
+    </script>
+</body>
+
+</html>

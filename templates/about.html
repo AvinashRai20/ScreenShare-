@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - ScreenShare</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='about.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <i class="fas fa-share-alt"></i> ScreenShare
+        </div>
+        <nav>
+            <a href="/"><i class="fas fa-home"></i> Home</a>
+            <a href="/about"><i class="fas fa-info-circle"></i> About</a>
+            <a href="/features"><i class="fas fa-star"></i> Features</a>
+            <a href="/contact"><i class="fas fa-envelope"></i> Contact</a>
+            <a href="/signin"><i class="fas fa-user-plus"></i> Sign In</a>
+            <a href="/login"><i class="fas fa-sign-in-alt"></i> Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>About ScreenShare</h1>
+                <p>Revolutionizing screen sharing for education and collaboration</p>
+            </div>
+            <div class="hero-image">
+                <img src="{{ url_for('static', filename='images/placeholder.svg') }}" alt="Screen Sharing">
+            </div>
+        </section>
+
+        <section class="story">
+            <h2>Our Story</h2>
+            <div class="story-content">
+                <div class="story-text">
+                    <p>ScreenShare was born from the need for seamless, secure, and intuitive screen sharing solutions in the digital age. Our founders, a team of passionate educators and technologists, recognized the challenges faced in remote learning
+                        and virtual collaboration.</p>
+                    <p>With cutting-edge WebRTC technology and modern design principles, we've created a platform that makes screen sharing as natural as face-to-face interaction.</p>
+                </div>
+                <div class="story-image">
+                    <img src="{{ url_for('static', filename='images/placeholder.svg') }}" alt="Our Team">
+                </div>
+            </div>
+        </section>
+
+        <section class="mission">
+            <h2>Our Mission</h2>
+            <div class="mission-cards">
+                <div class="card">
+                    <i class="fas fa-bullseye"></i>
+                    <h3>Empower Learning</h3>
+                    <p>Make education accessible and interactive through advanced screen sharing technology.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Ensure Security</h3>
+                    <p>Provide end-to-end encrypted connections for safe and private sharing.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-infinity"></i>
+                    <h3>Enable Collaboration</h3>
+                    <p>Foster global connections and teamwork with our intuitive platform.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats">
+            <h2>By the Numbers</h2>
+            <div class="stats-grid">
+                <div class="stat">
+                    <div class="number">1M+</div>
+                    <div class="label">Active Users</div>
+                </div>
+                <div class="stat">
+                    <div class="number">500K+</div>
+                    <div class="label">Rooms Created</div>
+                </div>
+                <div class="stat">
+                    <div class="number">99.9%</div>
+                    <div class="label">Uptime</div>
+                </div>
+                <div class="stat">
+                    <div class="number">24/7</div>
+                    <div class="label">Support</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="team">
+            <h2>Meet Our Team</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <img src="{{ url_for('static', filename='images/placeholder.svg') }}" alt="CEO">
+                    <h3>John Doe</h3>
+                    <p>CEO & Founder</p>
+                </div>
+                <div class="team-member">
+                    <img src="{{ url_for('static', filename='images/placeholder.svg') }}" alt="CTO">
+                    <h3>Jane Smith</h3>
+                    <p>CTO</p>
+                </div>
+                <div class="team-member">
+                    <img src="{{ url_for('static', filename='images/placeholder.svg') }}" alt="Designer">
+                    <h3>Bob Johnson</h3>
+                    <p>Lead Designer</p>
+                </div>
+                <div class="team-member">
+                    <img src="{{ url_for('static', filename='images/placeholder.svg') }}" alt="Developer">
+                    <h3>Alice Brown</h3>
+                    <p>Senior Developer</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-share-alt"></i> ScreenShare
+            </div>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <p>&copy; 2026 ScreenShare. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - ScreenShare</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='signin.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <i class="fas fa-share-alt"></i> ScreenShare
+        </div>
+        <nav>
+            <a href="/"><i class="fas fa-home"></i> Home</a>
+            <a href="/about"><i class="fas fa-info-circle"></i> About</a>
+            <a href="/features"><i class="fas fa-star"></i> Features</a>
+            <a href="/contact"><i class="fas fa-envelope"></i> Contact</a>
+            <a href="/signin"><i class="fas fa-user-plus"></i> Sign In</a>
+            <a href="/login"><i class="fas fa-sign-in-alt"></i> Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="auth-container">
+            <div class="auth-image">
+                <img src="{{ url_for('static', filename='images/placeholder.svg') }}" alt="Sign In">
+            </div>
+            <div class="auth-form">
+                <h1>Sign In to ScreenShare</h1>
+                <p>Join our community of educators and learners</p>
+
+                <div id="signin-form">
+                    <form>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="confirm-password">Confirm Password</label>
+                            <input type="password" id="confirm-password" name="confirm-password" required>
+                        </div>
+                        <button type="submit" class="btn-auth">Sign In</button>
+                    </form>
+                    <p class="switch-auth">Already have an account? <a href="/login">Login here</a></p>
+                </div>
+
+                <div id="signed-in" style="display: none;">
+                    <div class="welcome-message">
+                        <i class="fas fa-check-circle"></i>
+                        <h2>Welcome back!</h2>
+                        <p>You are now signed in to ScreenShare.</p>
+                        <button id="logout-btn" class="btn-logout">Logout</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-share-alt"></i> ScreenShare
+            </div>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <p>&copy; 2026 ScreenShare. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple client-side simulation
+        const signinForm = document.getElementById('signin-form');
+        const signedIn = document.getElementById('signed-in');
+        const logoutBtn = document.getElementById('logout-btn');
+
+        document.querySelector('.btn-auth').addEventListener('click', function(e) {
+            e.preventDefault();
+            // Simulate sign in
+            signinForm.style.display = 'none';
+            signedIn.style.display = 'block';
+        });
+
+        logoutBtn.addEventListener('click', function() {
+            signedIn.style.display = 'none';
+            signinForm.style.display = 'block';
+        });
+    </script>
+</body>
+
+</html>

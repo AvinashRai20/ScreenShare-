@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScreenShare - Modern Screen Sharing App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <i class="fas fa-share-alt"></i> ScreenShare
+        </div>
+        <nav>
+            <a href="/"><i class="fas fa-home"></i> Home</a>
+            <a href="/about"><i class="fas fa-info-circle"></i> About</a>
+            <a href="/features"><i class="fas fa-star"></i> Features</a>
+            <a href="/contact"><i class="fas fa-envelope"></i> Contact</a>
+            <a href="/signin"><i class="fas fa-user-plus"></i> Sign In</a>
+            <a href="/login"><i class="fas fa-sign-in-alt"></i> Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Welcome to ScreenShare</h1>
+            <p>Share your screen seamlessly with teachers and students. Create rooms for interactive learning.</p>
+        </section>
+
+        <section class="options">
+            <div class="option-card teacher">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <h2>For Teachers</h2>
+                <p>Create a room and start sharing your screen with students.</p>
+                <button id="create-room" class="btn-primary">Create Room</button>
+                <div id="room-created" style="display: none;">
+                    <p>Room Created: <span id="created-room-id"></span></p>
+                    <button id="enter-room" class="btn-secondary">Enter Room</button>
+                </div>
+            </div>
+
+            <div class="option-card student">
+                <i class="fas fa-user-graduate"></i>
+                <h2>For Students</h2>
+                <p>Join a room to view the teacher's screen and participate.</p>
+                <div id="join-room">
+                    <input type="text" id="room-id" placeholder="Enter Room ID">
+                    <button id="join-btn" class="btn-primary">Join Room</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-share-alt"></i> ScreenShare
+            </div>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <p>&copy; 2026 ScreenShare. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.socket.io/4.0.0/socket.io.min.js"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>

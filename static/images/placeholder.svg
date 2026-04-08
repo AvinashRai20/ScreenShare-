@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">ScreenShare Placeholder</title>
+  <desc id="desc">A generic placeholder image for the ScreenShare application.</desc>
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4facfe" />
+      <stop offset="100%" stop-color="#667eea" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="#f7f9ff" />
+  <rect x="60" y="40" width="680" height="420" rx="24" fill="url(#grad)" opacity="0.95" />
+  <g transform="translate(160 120)">
+    <rect x="0" y="0" width="480" height="280" rx="20" fill="#ffffff" opacity="0.95" />
+    <rect x="40" y="30" width="160" height="100" rx="16" fill="#4facfe" />
+    <rect x="280" y="30" width="160" height="100" rx="16" fill="#667eea" />
+    <rect x="40" y="160" width="160" height="24" rx="10" fill="#dde6ff" />
+    <rect x="280" y="160" width="160" height="24" rx="10" fill="#dde6ff" />
+    <rect x="40" y="210" width="400" height="18" rx="9" fill="#d0dafd" />
+    <rect x="40" y="245" width="260" height="18" rx="9" fill="#d0dafd" />
+    <text x="240" y="180" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="32" fill="#334155" font-weight="700">ScreenShare</text>
+    <text x="240" y="215" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="18" fill="#475569">Your screen sharing app</text>
+  </g>
+</svg>
